@@ -28,7 +28,7 @@ setup(
     namespace_packages=["cotidia"],
     include_package_data=True,
     install_requires=[
-        "django==5.0.*",
+        "django>=5.0,<5.3",
         "djangorestframework==3.15.*",
         "django-two-factor-auth==1.16.*",
         "django-appconf==1.0.*",
