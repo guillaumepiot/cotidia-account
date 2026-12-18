@@ -71,7 +71,7 @@ six==1.10.0
 stripe==1.53.0
 text-unidecode==1.0
 tinycss==0.4
-tqdm==4.19.4
+tqdm==4.66.3
 urllib3==1.22
 WeasyPrint==0.36
 webencodings==0.5.1
